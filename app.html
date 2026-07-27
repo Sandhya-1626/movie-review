@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movie Review Portal</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+    animation:slideDown 1s ease;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    background:#444;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.movie-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.movie-card{
+    background:white;
+    border-radius:10px;
+    text-align:center;
+    padding:15px;
+    box-shadow:0 0 10px gray;
+    transition:0.4s;
+}
+
+.movie-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.5);
+}
+
+.movie-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+button{
+    margin-top:10px;
+    padding:10px 20px;
+    border:none;
+    background:#ff5722;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#e64a19;
+    transform:scale(1.1);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+@keyframes slideDown{
+    from{
+        opacity:0;
+        transform:translateY(-50px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>🎬 Movie Review Portal</h1>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Movies</a>
+<a href="#">Reviews</a>
+<a href="#">Contact</a>
+</nav>
+
+<section class="movie-container">
+
+<div class="movie-card">
+<img src="https://via.placeholder.com/250x350" alt="Movie">
+<h2>Leo</h2>
+<p>⭐⭐⭐⭐☆</p>
+<p>Action thriller with outstanding performances.</p>
+<button>Read Review</button>
+</div>
+
+<div class="movie-card">
+<img src="https://via.placeholder.com/250x350" alt="Movie">
+<h2>Jailer</h2>
+<p>⭐⭐⭐⭐⭐</p>
+<p>Mass entertainer with excellent action scenes.</p>
+<button>Read Review</button>
+</div>
+
+<div class="movie-card">
+<img src="https://via.placeholder.com/250x350" alt="Movie">
+<h2>Vikram</h2>
+<p>⭐⭐⭐⭐☆</p>
+<p>Thrilling screenplay and amazing background music.</p>
+<button>Read Review</button>
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Movie Review Portal</p>
+</footer>
+
+</body>
+</html>
